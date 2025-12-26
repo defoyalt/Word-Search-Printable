@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Word Search Game</title>
+  <link rel="canonical" href="https://www.wordsearchprintable.net/custom.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-custom-page>
+  <div id="app">
+    <div class="nav top-nav">
+      <a href="index.html">Home</a>
+      <a href="index.html#/themes">Themes</a>
+      <a href="custom.html">Custom game</a>
+    </div>
+    <div class="shell">
+      <div class="breadcrumbs"><a href="index.html">Home</a> · Custom Game</div>
+      <h1>Create a Custom Word Search</h1>
+      <p class="longform">Paste your own words, pick a difficulty, and generate a printable word search instantly. Use this for spelling lists, subject vocabulary, or themed events.</p>
+      <form class="custom-form" data-custom-form="page" data-custom-target="#custom-game-slot">
+        <textarea class="custom-input" data-custom-input placeholder="Enter custom words (space / comma / line break separated)"></textarea>
+        <div style="display:flex;flex-direction:column;gap:8px;min-width:140px;">
+          <select class="select" data-custom-difficulty>
+            <option value="easy">easy</option>
+            <option value="medium" selected>medium</option>
+            <option value="difficult">difficult</option>
+            <option value="large-grid">large-grid</option>
+          </select>
+          <button class="btn secondary" type="submit">Generate</button>
+        </div>
+      </form>
+      <div class="custom-help">Min 3 words. Use spaces, commas, or line breaks. Difficulty controls grid size.</div>
+      <div id="custom-game-slot"></div>
+    </div>
+  </div>
+  <footer class="footer">
+    <a href="about.html">About</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
